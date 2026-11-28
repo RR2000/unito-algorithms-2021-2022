@@ -1,184 +1,184 @@
-# Laboratorio per il corso di Algoritmi e Strutture Dati: regole d'esame, indicazioni generali e suggerimenti, consegne per gli esercizi
+# Lab for the Algorithms and Data Structures course: exam rules, general guidelines and suggestions, exercise assignments
 
-# Regole d'esame
-
----
-
-**Importante**: gli studenti che hanno nel piano di studi l'insegnamento di Algoritmi con un numero di CFU **differente da 9** sono pregati di contattare il docente al più presto, al fine di concordare un programma d'esame commisurato ai CFU.
+# Exam rules
 
 ---
 
-Il progetto di laboratorio può essere svolto individualmente o in gruppo (al più 3 persone). **I membri di uno stesso gruppo devono appartenere tutti allo stesso turno di laboratorio**.
-
-ll progetto di laboratorio va consegnato mediante Git (vedi sotto) entro e non oltre la data della prova scritta che si intende sostenere. E' vietato sostenere la prova scritta in caso di mancata consegna del progetto di laboratorio. In caso di superamento della prova scritta, la prova orale (discussione del laboratorio) va sostenuta, previa prenotazione mediante apposita procedura che sarà messa a disposizione sulla pagina i-learn del corso, **nella medesima sessione della prova scritta superata** (si ricorda che le sessioni sono giugno-luglio 2022, settembre 2022, dicembre 2022 e gennaio-febbraio 2023).
-
-Si noti che, per la sola sessione di giugno-luglio saranno previsti due appelli e, pertanto, esisteranno due possibilità per la discussione del laboratorio (primo o secondo appello della sessione). Nelle altre sessioni, l'appello è unico. Ad esempio, se la studentessa/lo studente X supera la prova scritta a dicembre 2022, deve necessariamente sostenere la discussione di laboratorio con la prova orale di dicembre 2022 (non sarà possibile discutere a gennaio-febbraio 2023).
-
-Esempio:
-
-- la studentessa/lo studente X sostiene la prova scritta nel primo appello di giugno;
-- la studentessa/lo studente X deve assicurarsi che il progetto su GitLab, alla data della prova scritta che intende sostenere (in questo esempio, quella del primo appello di giugno), sia aggiornato alla versione che vuole presentare al docente di laboratorio;
-- se la studentessa/lo studente X supera la prova scritta nel primo appello di giugno, deve (pena la perdita del voto ottenuto nella prova scritta) iscriversi a uno degli appelli orali di giugno o luglio, prenotarsi su i-learn in uno degli slot messi a disposizione dal docente del turno di appartenenza e sostenere l'orale nello slot temporale prenotato.
-
-Le regole riportate sopra si applicano alla singola studentessa/al singolo studente. Per poter accedere alla discussione di laboratorio è in ogni caso necessaria l'iscrizione alla prova orale corrispondente su myunito.
-
-Studentesse/studenti diversi, appartenenti allo stesso gruppo, possono sostenere la prova **scritta** nello stesso appello o in appelli diversi. Se studentesse/studenti diversi, appartenenti allo stesso gruppo, superano la prova scritta nello stesso appello, **devono** sostenere l' **orale** nello stesso appello orale. Se studentesse/studenti diversi, appartenenti allo stesso gruppo, superano la prova scritta in appelli diversi, **possono** sostenere l'**orale** in appelli diversi.
-
-Ad esempio, si consideri un gruppo di laboratorio costituito dalle studentesse/dagli studenti X, Y e Z, e si supponga che i soli X e Y sostengano la prova scritta nel primo appello di giugno, X con successo, mentre Y con esito insufficiente. Devono essere rispettate le seguenti condizioni:
-
-- alla data della prova scritta del primo appello di giugno, il progetto di laboratorio del gruppo deve essere aggiornato alla versione che si intende presentare;
-- il solo studente X deve sostenere la prova orale nella sessione giugno-luglio,  procedendo come indicato nell'esempio riportato sopra, mentre Y e Z sosterranno la discussione quando avranno superato la prova scritta.
-- Supponiamo che Y e Z superino la prova scritta nell'appello di gennaio: essi dovranno sostenere la prova orale nella sessione di gennaio-febbraio.
-- Gli studenti Y e Z dovranno, di norma, discutere la stessa versione del progetto di laboratorio che ha discusso lo studente X; i.e., eventuali modifiche al laboratorio successive alla discussione di X dovranno essere debitamente documentate (i.e., il log delle modifiche dovrà comparire su GitLab) e motivate.
-
-**Validità del progetto di laboratorio** : le specifiche per il progetto di laboratorio descritte in questo documento resteranno valide fino all'ultimo appello della sessione gennaio-febbraio relativa al corrente anno accademico **(vale a dire, quella di gennaio-febbraio 2023)** e non oltre! Gli appelli delle sessioni successive a questa dovranno essere sostenuti sulla base delle specifiche che verranno descritte nella prossima edizione del laboratorio di algoritmi.
-
-
-# Indicazioni generali e suggerimenti
-
-## Uso di Git
-
-Durante la scrittura del codice è richiesto di usare in modo appropriato il sistema di versioning Git. Questa richiesta implica quanto segue:
-
-- il progetto di laboratorio va inizializzato "clonando" il repository del laboratorio come descritto nel file Git.md;
-- come è prassi nei moderni ambienti di sviluppo, è richiesto di effettuare commit frequenti. L'ideale è un commit per ogni blocco di lavoro terminato (es. creazione e test di una nuova funzione, soluzione di un baco, creazione di una nuova interfaccia, ...);
-- ogni membro del gruppo dovrebbe effettuare il commit delle modifiche che lo hanno visto come principale sviluppatore;
-- al termine del lavoro si dovrà consegnare l'intero repository.
-
-Il file Git.md contiene un esempio di come usare Git per lo sviluppo degli esercizi proposti per questo laboratorio.
+**Important**: students whose study plan includes the Algorithms course with a number of credits (CFU) **other than 9** are asked to contact the teacher as soon as possible, in order to agree on an exam programme proportionate to the credits.
 
 ---
 
-**Nota importante**: Su git dovrà essere caricato solamente il codice sorgente, in particolare nessun file dati dovrà essere oggetto di commit!
+The lab project can be done individually or in a group (at most 3 people). **The members of a group must all belong to the same lab shift**.
+
+The lab project must be handed in through Git (see below) no later than the date of the written exam you intend to take. Taking the written exam without having handed in the lab project is not allowed. If the written exam is passed, the oral exam (discussion of the lab) must be taken, after booking it through the procedure that will be made available on the course's i-learn page, **in the same session as the passed written exam** (remember that the sessions are June-July 2022, September 2022, December 2022 and January-February 2023).
+
+Note that only the June-July session will have two exam dates and, therefore, there will be two chances for the lab discussion (first or second date of the session). In the other sessions there is a single date. For example, if student X passes the written exam in December 2022, they must take the lab discussion with the oral exam of December 2022 (it will not be possible to discuss it in January-February 2023).
+
+Example:
+
+- student X takes the written exam on the first June date;
+- student X must make sure that the project on GitLab, at the date of the written exam they intend to take (in this example, the first June date), is updated to the version they want to present to the lab teacher;
+- if student X passes the written exam on the first June date, they must (or lose the grade obtained in the written exam) register for one of the June or July oral exams, book on i-learn one of the slots made available by the teacher of their shift, and take the oral exam in the booked time slot.
+
+The rules above apply to each individual student. To access the lab discussion, registration for the corresponding oral exam on myunito is required in any case.
+
+Different students belonging to the same group can take the **written** exam on the same date or on different dates. If different students belonging to the same group pass the written exam on the same date, they **must** take the **oral** exam on the same oral date. If different students belonging to the same group pass the written exam on different dates, they **can** take the **oral** exam on different dates.
+
+For example, consider a lab group made of students X, Y and Z, and suppose that only X and Y take the written exam on the first June date, X successfully, while Y fails. The following conditions must be met:
+
+- at the date of the written exam of the first June date, the group's lab project must be updated to the version they intend to present;
+- only student X must take the oral exam in the June-July session, proceeding as shown in the example above, while Y and Z will take the discussion once they have passed the written exam.
+- Suppose that Y and Z pass the written exam on the January date: they will have to take the oral exam in the January-February session.
+- Students Y and Z will, as a rule, have to discuss the same version of the lab project that student X discussed; i.e., any change to the lab made after X's discussion must be properly documented (i.e., the log of the changes must appear on GitLab) and justified.
+
+**Validity of the lab project** : the specifications for the lab project described in this document will remain valid until the last exam date of the January-February session of the current academic year **(that is, January-February 2023)** and no later! Exams in the sessions after this one will have to be taken according to the specifications that will be described in the next edition of the algorithms lab.
+
+
+# General guidelines and suggestions
+
+## Using Git
+
+While writing the code you are required to use the Git versioning system properly. This requirement implies the following:
+
+- the lab project must be initialised by "cloning" the lab repository as described in the file Git.md;
+- as is common practice in modern development environments, you are required to commit often. The ideal is one commit for each finished block of work (e.g. creating and testing a new function, fixing a bug, creating a new interface, ...);
+- each group member should commit the changes for which they were the main developer;
+- at the end of the work, the whole repository must be handed in.
+
+The file Git.md contains an example of how to use Git to develop the exercises proposed for this lab.
 
 ---
 
-Si rammenta che la valutazione del progetto di laboratorio considererà anche l'uso adeguato di git da parte di ciascun membro del gruppo.
+**Important note**: only the source code must be uploaded to git; in particular, no data file must be committed!
 
-## Linguaggio in cui sviluppare il laboratorio
+---
 
-Gli esercizi vanno implementati utilizzando il linguaggio C o Java come precisato di seguito:
+Remember that the evaluation of the lab project will also take into account the proper use of git by each group member.
 
-- Esercizio 1: C
-- Esercizio 2: C
-- Esercizio 3: Java
-- Esercizio 4: Java
+## Language for the lab
 
-Come indicato sotto, alcuni esercizi chiedono di implementare codice generico. Seguono alcuni suggerimenti sul modo di realizzare codice con questa caratteristica nei due linguaggi accettati.
+The exercises must be implemented in C or Java as specified below:
 
-**Nota** : Con "codice generico" si intende codice che deve poter essere eseguito con tipi di dato non noti a tempo di compilazione.
+- Exercise 1: C
+- Exercise 2: C
+- Exercise 3: Java
+- Exercise 4: Java
 
-**Suggerimenti (C)**: Nel caso del C, è necessario capire come meglio approssimare l'idea di codice generico utilizzando quanto permesso dal linguaggio. Un approccio comune è far sì che le funzioni e le procedure presenti nel codice prendano in input puntatori a `void` e utilizzino qualche funzione fornita dall'utente per accedere alle componenti necessarie.
+As indicated below, some exercises ask you to implement generic code. Here are some suggestions on how to write code with this property in the two accepted languages.
 
-Nota: chi è in grado di realizzare tipi di dato astratto tramite tipi opachi è incoraggiato a procedere in questa direzione.
+**Note** : "generic code" means code that must be able to run with data types that are not known at compile time.
 
-**Suggerimenti (Java)**: Sebbene in Java la soluzione più in linea con il moderno utilizzo del linguaggio richiederebbe la creazione di classi parametriche, tutte le scelte implementative (compresa la decisione di usare o meno classi parametriche) sono lasciate agli studenti. Inoltre, è possibile (e consigliato) usare gli ArrayList invece degli array nativi al fine di semplificare la realizzazione di codice generico.
+**Suggestions (C)**: In C, you need to understand how best to approximate the idea of generic code using what the language allows. A common approach is to have the functions and procedures in the code take `void` pointers as input and use some function provided by the user to access the needed components.
 
-## Uso di librerie esterne e/o native del linguaggio scelto
+Note: those who are able to build abstract data types through opaque types are encouraged to go in this direction.
 
-È vietato (sia nello sviluppo in Java che in quello in C) l'uso di strutture dati native del linguaggio scelto o offerte da librerie esterne, quando la loro realizzazione è richiesta da uno degli esercizi proposti.
+**Suggestions (Java)**: Although in Java the solution most in line with modern use of the language would require parametric classes, all implementation choices (including the decision whether or not to use parametric classes) are left to the students. Moreover, it is possible (and recommended) to use ArrayList instead of native arrays to make writing generic code easier.
 
-È, invece, possibile l'uso di strutture dati native del linguaggio o offerte da librerie esterne, se la loro realizzazione non è richiesta da uno degli esercizi proposti.
+## Use of external libraries and/or libraries native to the chosen language
 
-Es.: nello sviluppo in Java, l'uso di ArrayList è da ritenersi possibile, se nessun esercizio chiede la realizzazione in Java di un array dinamico.
+It is forbidden (both in Java and in C) to use data structures native to the chosen language or provided by external libraries, when their implementation is required by one of the proposed exercises.
 
-## Qualità dell'implementazione
+It is, instead, allowed to use data structures native to the language or provided by external libraries, if their implementation is not required by any of the proposed exercises.
 
-È parte del mandato degli esercizi la realizzazione di codice di buona qualità.
+E.g.: when developing in Java, using ArrayList is allowed, if no exercise asks for the implementation of a dynamic array in Java.
 
-Per "buona qualità" intendiamo codice ben modularizzato, ben commentato e ben testato.
+## Quality of the implementation
 
-**Alcuni suggerimenti:**
+Writing good quality code is part of the exercises' mandate.
 
-- verificare che il codice sia suddiviso correttamente in package o moduli;
-- aggiungere un commento, prima di una definizione, che spiega il funzionamento dell'oggetto definito. Evitare quando possibile di commentare direttamente il codice interno alle funzioni/metodi implementati (se il codice è ben scritto, i commenti in genere non servono);
-- la lunghezza di un metodo/funzione è in genere un campanello di allarme: se essa cresce troppo, probabilmente è necessario rifattorizzare il codice spezzando la funzione in più parti. In linea di massima si può consigliare di intervenire quando la funzione cresce sopra le 30 righe (considerando anche commenti e spazi bianchi);
-- sono accettabili commenti in italiano, sebbene siano preferibili in inglese;
-- tutti i nomi (es., nomi di variabili, di metodi, di classi, ecc.) *devono* essere significativi e in inglese;
-- il codice deve essere correttamente indentato; impostare l'indentazione a 2 caratteri (un'indentazione di 4 caratteri è ammessa ma scoraggiata) e impostare l'editor in modo che inserisca "soft tabs" (cioè, deve inserire il numero corretto di spazi invece che un carattere di tabulazione);
-- per dare i nomi agli identificatori, seguire le convenzioni in uso per il linguaggio scelto:
-    - Java: i nomi dei package sono tutti in minuscolo senza separazione fra le parole (es. thepackage); i nomi dei tipi (classi, interfacce, ecc.) iniziano con una lettera maiuscola e proseguono in camel case (es. TheClass), i nomi dei metodi e delle variabili iniziano con una lettera minuscola e proseguono in camel case (es. theMethod), i nomi delle costanti sono tutti in maiuscolo e in formato snake case (es. THE\_CONSTANT);
-    - C:  macro e costanti sono tutti in maiuscolo e in formato snake case (es. THE\_MACRO, THE\_CONSTANT); i nomi di tipo (e.g.  struct, typedefs, enums, ...) iniziano con una lettera maiuscola e proseguono in camel case (e.g., TheType, TheStruct); i nomi di funzione iniziano con una lettera minuscola e proseguono in snake case (e.g., the\_function());
-- i file vanno salvati in formato UTF-8.
+By "good quality" we mean code that is well modularised, well commented and well tested.
 
-# Consegne per gli esercizi
+**Some suggestions:**
 
-**Nota** : la presente sezione contiene alcune formule descritte usando la sintassi \LaTeX. È possibile convertire l'intero documento in formato pdf - di più facile lettura - usando l'utility pandoc. Da riga di comando (Unix):
+- check that the code is correctly split into packages or modules;
+- add a comment before a definition, explaining how the defined object works. Avoid, when possible, commenting the code inside the implemented functions/methods directly (if the code is well written, comments are usually not needed);
+- the length of a method/function is usually a warning sign: if it grows too much, the code probably needs to be refactored by splitting the function into several parts. As a rule of thumb, you should act when the function grows over 30 lines (counting comments and blank lines too);
+- comments in Italian are acceptable, although English ones are preferable;
+- all names (e.g., names of variables, methods, classes, etc.) *must* be meaningful and in English;
+- the code must be correctly indented; set the indentation to 2 characters (an indentation of 4 characters is allowed but discouraged) and set the editor to insert "soft tabs" (that is, it must insert the right number of spaces instead of a tab character);
+- to name identifiers, follow the conventions of the chosen language:
+    - Java: package names are all lowercase with no separation between words (e.g. thepackage); type names (classes, interfaces, etc.) start with an uppercase letter and continue in camel case (e.g. TheClass), method and variable names start with a lowercase letter and continue in camel case (e.g. theMethod), constant names are all uppercase in snake case (e.g. THE\_CONSTANT);
+    - C:  macros and constants are all uppercase in snake case (e.g. THE\_MACRO, THE\_CONSTANT); type names (e.g.  struct, typedefs, enums, ...) start with an uppercase letter and continue in camel case (e.g., TheType, TheStruct); function names start with a lowercase letter and continue in snake case (e.g., the\_function());
+- files must be saved in UTF-8 format.
+
+# Exercise assignments
+
+**Note** : this section contains some formulas written with \LaTeX syntax. You can convert the whole document to pdf - easier to read - with the pandoc utility. From the command line (Unix):
 
 pandoc README.md -o README.pdf
 
 ---
 
-**Importante**: Gli esercizi richiedono (fra le altre cose) di sviluppare codice generico. Nello sviluppare questa parte, si deve assumere di stare sviluppando una libreria generica intesa come fondamento di futuri programmi. Non è pertanto lecito fare assunzioni semplificative; in generale, l'implementazione della libreria generica deve restare separata e non deve essere influenzata in alcun modo dagli usi di essa eventualmente richiesti negli esercizi (ad esempio, se un esercizio dovesse richiedere l'implementazione della struttura dati grafo e quello stesso o un altro esercizio dovesse richiedere l'implementazione, a partire da tale struttura dati, di un algoritmo per il calcolo delle componenti connesse di un grafo, l'implementazione della struttura dati dovrebbe essere separata dall'algoritmo per il calcolo delle componenti connesse e *non* dovrebbe contenere elementi – variabili, procedure, funzioni, metodi, ecc. – eventualmente utili a tale algoritmo, ma non essenziali alla struttura dati; analogamente, se un esercizio dovesse richiedere di operare su grafi con nodi di tipo stringa, l'implementazione della struttura dati grafo dovrebbe restare generica e non potrebbe quindi assumere per i nodi il solo tipo stringa).
+**Important**: The exercises require (among other things) writing generic code. When writing this part, you must assume you are developing a generic library meant as the foundation of future programs. Simplifying assumptions are therefore not allowed; in general, the implementation of the generic library must stay separate and must not be influenced in any way by the uses of it that the exercises may require (for example, if an exercise required the implementation of the graph data structure and that same or another exercise required the implementation, on top of that data structure, of an algorithm computing the connected components of a graph, the implementation of the data structure should be separate from the algorithm computing the connected components and should *not* contain elements – variables, procedures, functions, methods, etc. – that might be useful to that algorithm but are not essential to the data structure; similarly, if an exercise required working on graphs with string nodes, the implementation of the graph data structure should stay generic and could not therefore assume the string type only for the nodes).
 
 ---
 
-In sede di discussione d'esame, sarà facoltà del docente chiedere di eseguire gli algoritmi implementati su dati forniti dal docente stesso. Nel caso questi dati siano memorizzati su file, questi saranno dei csv con la medesima struttura dei dataset forniti e descritti nel testo dell'esercizio. I codici sviluppati dovranno consentire un rapido e semplice adattamento agli input forniti: ad esempio, **una buona implementazione consentirà di inserire in input il nome del file su cui eseguire il test**, mentre una peggiore richiederà di modificare il codice sorgente e una successiva compilazione a fronte della sola modifica del nome del file contenente il dataset.
+During the exam discussion, the teacher may ask you to run the implemented algorithms on data provided by the teacher. If these data are stored in files, they will be csv files with the same structure as the datasets provided and described in the exercise text. The code you write must allow a quick and simple adaptation to the given inputs: for example, **a good implementation will allow passing as input the name of the file to run the test on**, while a worse one will require changing the source code and recompiling just because the name of the file containing the dataset changed.
 
 ## Unit Testing
 
-Come indicato esplicitamente nei testi degli esercizi, il progetto di laboratorio comprende anche la definizione di opportune suite di unit test.
+As explicitly stated in the exercise texts, the lab project also includes writing suitable unit test suites.
 
-Si rammenta, però, che il focus del laboratorio è l'implementazione di strutture dati e algoritmi. Relativamente agli unit-test sarà quindi sufficiente che gli studenti dimostrino di averne colto il senso e di saper realizzare una suite di test sufficiente a coprire i casi più comuni e i casi limite.
+Remember, however, that the focus of the lab is the implementation of data structures and algorithms. As for unit tests, it will therefore be enough for students to show that they have understood their purpose and that they can write a test suite good enough to cover the most common cases and the edge cases.
 
-## Esercizio 1
+## Exercise 1
 
-### Linguaggio richiesto: C
+### Required language: C
 
-### Testo
+### Text
 
-Implementare una libreria che offre due algoritmi di ordinamento `Quick Sort` e `Binary Insertion Sort`. Con `Binary Insertion Sort` ci riferiamo a una versione dell'algoritmo `Insertion Sort` in cui la posizione all'interno della sezione ordinata del vettore in cui inserire l'elemento corrente è determinata tramite ricerca binaria. Nell'implementazione del `Quick Sort`, la scelta del `pivot` dovrà essere studiato e discusso nella relazione.
+Implement a library that offers two sorting algorithms, `Quick Sort` and `Binary Insertion Sort`. By `Binary Insertion Sort` we mean a version of the `Insertion Sort` algorithm in which the position, within the sorted section of the array, where the current element is inserted is found through binary search. In the `Quick Sort` implementation, the choice of the `pivot` must be studied and discussed in the report.
 
-Il codice che implementa `Quick Sort` e `Binary Insertion Sort` deve essere generico. Inoltre, la libreria deve permettere di specificare (cioè deve accettare in input) il criterio secondo cui ordinare i dati.
+The code implementing `Quick Sort` and `Binary Insertion Sort` must be generic. Moreover, the library must allow specifying (that is, it must accept as input) the criterion by which the data are sorted.
 
 ### Unit Testing
 
-Implementare gli unit-test per la libreria secondo le indicazioni suggerite nel documento Unit Testing.
+Implement the unit tests for the library following the guidelines in the Unit Testing document.
 
-### Uso della libreria di ordinamento implementata
+### Using the implemented sorting library
 
-Il file `records.csv` che potete trovare (compresso) all'indirizzo
+The file `records.csv`, which you can find (compressed) at
 
 ```
 https://datacloud.di.unito.it/index.php/s/X7qC8JSLNRtLxPC
 ```
 
-contiene 20 milioni di record da ordinare.
-Ogni record è descritto su una riga e contiene i seguenti campi:
+contains 20 million records to sort.
+Each record is on one line and contains the following fields:
 
-- id: (tipo intero) identificatore univoco del record;
-- field1: (tipo stringa) contiene parole estratte dalla divina commedia,
-  potete assumere che i valori non contengano spazi o virgole;
-- field2: (tipo intero);
-- field3: (tipo floating point);
+- id: (integer) unique identifier of the record;
+- field1: (string) contains words taken from the Divine Comedy,
+  you can assume that the values contain no spaces or commas;
+- field2: (integer);
+- field3: (floating point);
 
-Il formato è un CSV standard: i campi sono separati da virgole; i record sono
-separati da `\n`.
+The format is a standard CSV: fields are separated by commas; records are
+separated by `\n`.
 
-Usando gli algoritmi `Quick Sort` e `Binary Insertion Sort` implementati, si ordinino i *record* (non è sufficiente ordinare i
-singoli campi) contenuti nel file `records.csv` in ordine non decrescente secondo i valori contenuti nei tre campi "field" (pertanto, è necessario ripetere l'ordinamento tre volte, una volta per ciascun campo).
+Using the implemented `Quick Sort` and `Binary Insertion Sort` algorithms, sort the *records* (sorting the
+single fields is not enough) in the file `records.csv` in non-decreasing order by the values in the three "field" fields (therefore, the sorting must be repeated three times, once for each field).
 
-Si misurino i tempi di risposta variando il criterio di scelta del `pivot` nel `Quick Sort` e si produca una breve relazione in cui si riportano i risultati ottenuti insieme a un loro commento. Nel caso l'ordinamento si protragga per più di 10 minuti potete interrompere l'esecuzione e riportare un fallimento dell'operazione.
+Measure the response times while changing the `pivot` selection criterion in `Quick Sort` and write a short report with the results obtained along with a comment on them. If the sorting takes more than 10 minutes you can stop the execution and report a failure of the operation.
 
-I risultati sono quelli che vi sareste aspettati? Se sì, perché? Se no, fate delle ipotesi circa il motivo per cui gli algoritmi non funzionano come vi aspettate, un algoritmo offre delle prestazioni migliori dell'altro, la scelta del `pivot` influenza le prestazioni di `Quick Sort`. Verificatele e riportate quanto scoperto nella relazione.
+Are the results what you expected? If yes, why? If not, make hypotheses about why the algorithms do not work as you expect, why one algorithm performs better than the other, and how the choice of the `pivot` affects the performance of `Quick Sort`. Verify them and report your findings in the report.
 
-**Si ricorda che** che il file `records.csv` **NON DEVE ESSERE OGGETTO DI COMMIT SU GIT!**
+**Remember that** the file `records.csv` **MUST NOT BE COMMITTED TO GIT!**
 
-## Esercizio 2 - Skip List
+## Exercise 2 - Skip List
 
-### Linguaggio richiesto: C
+### Required language: C
 
-### Testo
+### Text
 
-Realizzare una struttura dati chiamata `skip_list`. La `skip_list` è un tipo di lista concatenata che memorizza una *lista ordinata* di elementi.
+Build a data structure called `skip_list`. The `skip_list` is a kind of linked list that stores a *sorted list* of elements.
 
-Al contrario delle liste concatenate classiche, la `skip_list` è una struttura dati probabilistica che permette di realizzare l'operazione di ricerca con complessità `O(log n)` in termini di tempo. Anche le operazioni di inserimento e cancellazione di elementi possono essere realizzate in tempo `O(log n)`. Per questa ragione, la `skip_list` è una delle strutture dati che vengono spesso utilizzate per indicizzare dati.
+Unlike classic linked lists, the `skip_list` is a probabilistic data structure that allows searching in `O(log n)` time. Insertion and deletion of elements can also be done in `O(log n)` time. For this reason, the `skip_list` is one of the data structures often used to index data.
 
-Ogni nodo di una lista concatenata contiene un puntatore all'elemento successivo nella lista. Dobbiamo quindi scorrere la lista sequenzialmente per trovare un elemento nella lista. La `skip_list` velocizza l'operazione di ricerca creando delle "vie espresse" che permettono di saltare parte della lista durante l'operazione di ricerca. Questo è possibile perché ogni nodo della `skip_list` contiene non solo un singolo puntatore al prossimo elemento della lista, ma un array di puntatori che ci permettono di saltare a diversi punti seguenti nella lista. Un esempio di questo schema è rappresentato nella seguente figura:
+Each node of a linked list contains a pointer to the next element of the list. We therefore have to scan the list sequentially to find an element in it. The `skip_list` speeds up the search by creating "express lanes" that allow skipping part of the list during the search. This is possible because each node of the `skip_list` contains not just a single pointer to the next element of the list, but an array of pointers that let us jump to several following points in the list. An example of this scheme is shown in the following figure:
 
-![Esempio di una `skip_list`. Dal nodo che contiene il numero 6 si può saltare direttamente ai nodi 9 e 25, senza visitare gli altri nodi.](skiplist.png)
+![Example of a `skip_list`. From the node containing the number 6 you can jump directly to nodes 9 and 25, without visiting the other nodes.](skiplist.png)
 
-Si implementi quindi una libreria che realizza la struttura dati `skip_list`. L'implementazione deve essere generica per quanto riguarda il tipo dei dati memorizzati nella struttura. Come suggerimento, una possibile definizione del tipo di dati `skip_list` è la seguente:
+Implement a library that provides the `skip_list` data structure. The implementation must be generic with respect to the type of the data stored in the structure. As a suggestion, a possible definition of the `skip_list` data type is the following:
 
 ```
 #define MAX_HEIGHT ....
@@ -199,17 +199,17 @@ struct _Node {
 };
 ```
 
-Dove:
+Where:
 
-- `MAX_HEIGHT`: è una costante che definisce il massimo numero di puntatori che possono esserci in un singolo nodo della `skip_list`. Come si vede nella figura, ogni nodo può avere un numero distinto di puntatori.
+- `MAX_HEIGHT`: is a constant that defines the maximum number of pointers that a single node of the `skip_list` can have. As the figure shows, each node can have a different number of pointers.
 
-- `unsigned int size`: è il numero di puntatori in un dato nodo della `skip_list`.
+- `unsigned int size`: is the number of pointers in a given node of the `skip_list`.
 
-- `unsigned int max_level`: determina il massimo attuale tra i vari `size`.
+- `unsigned int max_level`: is the current maximum among the various `size` values.
 
-La libreria deve includere le due operazioni elencate sotto, che sono riportate in pseudo-codice. Tradurre lo pseudo-codice in C.
+The library must include the two operations listed below, given in pseudo-code. Translate the pseudo-code into C.
 
-##### insertSkipList: Inserisce I nella skiplist ``list``
+##### insertSkipList: Inserts I into the skiplist ``list``
 ```
 insertSkipList(list, I)
 
@@ -229,7 +229,7 @@ insertSkipList(list, I)
             k++
 ```
 
-La funzione ``randomLevel()`` determina il numero di puntatori da includere nel nuovo nodo e deve essere realizzata conformemente al seguente algoritmo. Spiegare il vantaggio di questo algoritmo nella relazione da consegnare con l'esercizio:
+The function ``randomLevel()`` determines the number of pointers to include in the new node and must be written according to the following algorithm. Explain the advantage of this algorithm in the report to hand in with the exercise:
 ```
 randomLevel()
     lvl = 1
@@ -240,7 +240,7 @@ randomLevel()
     return lvl
 ```
 
-#####  searchSkipList: Verifica se I è presente nella skiplist list
+#####  searchSkipList: Checks whether I is in the skiplist list
 ```
 searchSkipList(list, I)
     x = list->head
@@ -259,39 +259,39 @@ searchSkipList(list, I)
 ```
 
 
-La libreria deve anche includere delle funzioni che permettono di creare una `skip_list` vuota e cancellare completamente una `skip_list` esistente. Quest'ultima operazione, in particolare, deve liberare correttamente tutta la memoria allocata per la `skip_list`.
+The library must also include functions to create an empty `skip_list` and to completely delete an existing `skip_list`. The latter operation, in particular, must correctly free all the memory allocated for the `skip_list`.
 
 
 ### Unit Testing
 
-Implementare gli unit-test per tutte le operazioni della `skip_list` secondo le indicazioni suggerite nel documento Unit Testing.
+Implement the unit tests for all the operations of the `skip_list` following the guidelines in the Unit Testing document.
 
-### Uso delle funzioni implementate
+### Using the implemented functions
 
-All'indirizzo
+At
 
 ```
 https://datacloud.di.unito.it/index.php/s/taii8aA8rNnXgCN
 ```
-potete trovare un dizionario (`dictionary.txt`) e un file da correggere (`correctme.txt`).
+you can find a dictionary (`dictionary.txt`) and a file to correct (`correctme.txt`).
 
-Il dizionario contiene un elenco di parole. Le parole sono scritte di seguito, ciascuna su una riga.
+The dictionary contains a list of words. The words are written one after the other, each on its own line.
 
-Il file `correctme.txt` contiene un testo da correggere. Alcune parole in questo testo non ci sono nel dizionario.
+The file `correctme.txt` contains a text to correct. Some words in this text are not in the dictionary.
 
-Si implementi una applicazione che usa la struttura dati ``skip_list`` per determinare in maniera efficiente la lista di parole nel testo da correggere non presenti nel dizionario dato come input al programma.
+Implement an application that uses the ``skip_list`` data structure to efficiently find the list of words in the text to correct that are not in the dictionary given as input to the program.
 
-Si sperimenti il funzionamento dell'applicazione considerando diversi valori per la constante ``MAX_HEIGHT``, riportando in una breve relazione (circa una pagina) i risultati degli esperimenti.
+Try the application with different values of the constant ``MAX_HEIGHT``, reporting the results of the experiments in a short report (about one page).
 
-**Si ricorda** che il dizionario e `correctme.txt` **NON DEVONO ESSERE OGGETTO DI COMMIT SU GIT!**
+**Remember** that the dictionary and `correctme.txt` **MUST NOT BE COMMITTED TO GIT!**
 
-### Condizioni per la consegna:
+### Hand-in conditions:
 
--- Creare una sottocartella chiamata ``ex2`` all'interno del repository.
+-- Create a subfolder called ``ex2`` inside the repository.
 
--- La consegna deve obbligatoriamente contenere un `Makefile`. Il `Makefile` deve produrre all'interno di ``ex2/build`` un file eseguibile chiamato ``main_ex2``.
+-- The hand-in must contain a `Makefile`. The `Makefile` must produce, inside ``ex2/build``, an executable file called ``main_ex2``.
 
--- ``main_ex2`` deve ricevere come parametri il path del dizionario da usare come riferimento e il file da correggere, necessariamente in quest'ordine. Il risultato va stampato a schermo, con le parole ordinate come nel file da correggere. Per esempio:
+-- ``main_ex2`` must take as parameters the path of the dictionary to use as reference and the file to correct, in this order. The result must be printed on screen, with the words in the same order as in the file to correct. For example:
 
 ```
 $ ./main_ex2 /tmp/data/dictionary.txt /tmp/data/correctme.txt 
@@ -305,111 +305,111 @@ corpito
 wita
 ```
 
-## Esercizio 3
+## Exercise 3
 
-### Linguaggio richiesto: Java
+### Required language: Java
 
-### Testo
+### Text
 
-Si implementi una libreria che realizza la struttura dati Heap Minimo. La struttura dati deve:
-- rappresentare internamente lo heap tramite un vettore (è possibile usare anche altre strutture interne di supporto, se necessarie);
-- consentire un numero qualunque e non noto a priori di elementi dello heap;
-- essere generica per quanto riguarda il tipo degli elementi dello heap;
-- essere generica per quanto riguarda il criterio di confronto fra elementi dello heap.
+Implement a library that provides the Min Heap data structure. The data structure must:
+- represent the heap internally with an array (other internal support structures can also be used, if needed);
+- allow any number of elements in the heap, not known in advance;
+- be generic with respect to the type of the heap elements;
+- be generic with respect to the criterion used to compare heap elements.
 
-Essa deve, inoltre, offrire (almeno) le seguenti operazioni (accanto a ogni operazione è specificata la
-complessità richiesta, in cui n indica il numero di elementi dello heap):
-- creazione di uno heap minimo vuoto - O(1);
-- inserimento di un elemento - O(log n);
-- restituzione della dimensione dello heap - O(1);
-- restituzione del genitore di un elemento - O(1);
-- restituzione del figlio sinistro di un elemento - O(1);
-- restituzione del figlio destro di un elemento - O(1);
-- estrazione dell'elemento con valore minimo - O(log n);
-- diminuzione del valore di un elemento - O(log n).
+It must also offer (at least) the following operations (next to each operation is the required
+complexity, where n is the number of elements in the heap):
+- creation of an empty min heap - O(1);
+- insertion of an element - O(log n);
+- returning the size of the heap - O(1);
+- returning the parent of an element - O(1);
+- returning the left child of an element - O(1);
+- returning the right child of an element - O(1);
+- extraction of the element with the minimum value - O(log n);
+- decreasing the value of an element - O(log n).
 
-Una descrizione della struttura dati Heap è riportata sui lucidi e le dispense fornite nella parte di teoria del corso,
-nonché sul testo Cormen et al, `Introduzione agli algoritmi e strutture dati`, McGraw-Hill, Terza edizione, 2010, nel capitolo `Heapsort`. In particolare, si suggerisce il riferimento al testo per tutti quegli aspetti non esplicitamente trattati a lezione.
-
-### Unit Testing
-
-Implementare gli unit-test per la libreria secondo le indicazioni suggerite nel documento Unit Testing.
-
-## Esercizio 4
-
-### Linguaggio richiesto: Java
-
-### Testo
-
-Si implementi una libreria che realizza la struttura dati Grafo in modo che **sia ottimale per dati sparsi**
-(IMPORTANTE: le scelte implementative che farete dovranno essere giustificate in relazione alle nozioni presentate
-durante le lezioni in aula). La struttura deve consentire di rappresentare sia grafi diretti che grafi non diretti
-(suggerimento:  un grafo non diretto può essere rappresentato usando un'implementazione per grafi diretti modificata
-per garantire che, per ogni arco (a,b), etichettato w, presente nel grafo, sia presente nel grafo anche l'arco (b,a),
-etichettato w. Ovviamente, il grafo dovrà mantenere l'informazione che specifica se esso è un grafo diretto o non diretto.).
-
-L'implementazione deve essere generica sia per quanto riguarda il tipo dei nodi, sia per quanto riguarda le etichette
-degli archi.
-
-La struttura dati implementata dovrà offrire (almeno) le seguenti operazioni (accanto a ogni operazione è specificata la
-complessità richiesta; n può indicare il numero di nodi o il numero di archi, a seconda del contesto):
-
-- Creazione di un grafo vuoto – O(1)
-- Aggiunta di un nodo – O(1)
-- Aggiunta di un arco – O(1)
-- Verifica se il grafo è diretto – O(1)
-- Verifica se il grafo contiene un dato nodo – O(1)
-- Verifica se il grafo contiene un dato arco – O(1)  (*)
-- Cancellazione di un nodo – O(n)
-- Cancellazione di un arco – O(1)  (*)
-- Determinazione del numero di nodi – O(1)
-- Determinazione del numero di archi – O(n)
-- Recupero dei nodi del grafo – O(n)
-- Recupero degli archi del grafo – O(n)
-- Recupero nodi adiacenti di un dato nodo – O(1)  (*)
-- Recupero etichetta associata a una coppia di nodi – O(1) (*)
-
-(*) quando il grafo è veramente sparso, assumendo che l'operazione venga effettuata su un nodo la cui lista di adiacenza ha una lunghezza in O(1).
+A description of the Heap data structure is given in the slides and lecture notes of the theory part of the course,
+as well as in the book by Cormen et al, `Introduzione agli algoritmi e strutture dati` (the Italian edition of Introduction to Algorithms), McGraw-Hill, Third edition, 2010, in the chapter `Heapsort`. In particular, the book is the suggested reference for all the aspects not explicitly covered in class.
 
 ### Unit Testing
 
-Implementare gli unit-test per la libreria secondo le indicazioni suggerite nel documento Unit Testing.
+Implement the unit tests for the library following the guidelines in the Unit Testing document.
 
-### Uso delle librerie che implementano la struttura dati Grafo e la struttura dati Heap
+## Exercise 4
 
-Si implementi l'algoritmo di Dijkstra per determinare i cammini minimi da sorgente unica in un grafo orientato pesato, con pesi degli archi tutti non negativi.
+### Required language: Java
 
-L'implementazione dell'algoritmo di Dijkstra dovrà operare su un grafo realizzato tramite la libreria implementata secondo le specifiche fornite sopra e dovrà inoltre utilizzare al proprio interno una coda di priorità minima rappresentata con un heap realizzato con la libreria implementata secondo le specifiche dell'Esercizio 3.
+### Text
+
+Implement a library that provides the Graph data structure so that **it is optimal for sparse data**
+(IMPORTANT: your implementation choices must be justified with reference to the notions presented
+in class). The structure must allow representing both directed and undirected graphs
+(hint: an undirected graph can be represented using an implementation for directed graphs modified
+to ensure that, for every edge (a,b), labelled w, in the graph, the edge (b,a),
+labelled w, is also in the graph. Of course, the graph must keep the information that says whether it is a directed or an undirected graph.).
+
+The implementation must be generic both for the type of the nodes and for the labels
+of the edges.
+
+The implemented data structure must offer (at least) the following operations (next to each operation is the required
+complexity; n can be the number of nodes or the number of edges, depending on the context):
+
+- Creation of an empty graph – O(1)
+- Adding a node – O(1)
+- Adding an edge – O(1)
+- Checking whether the graph is directed – O(1)
+- Checking whether the graph contains a given node – O(1)
+- Checking whether the graph contains a given edge – O(1)  (*)
+- Deleting a node – O(n)
+- Deleting an edge – O(1)  (*)
+- Getting the number of nodes – O(1)
+- Getting the number of edges – O(n)
+- Retrieving the nodes of the graph – O(n)
+- Retrieving the edges of the graph – O(n)
+- Retrieving the adjacent nodes of a given node – O(1)  (*)
+- Retrieving the label associated with a pair of nodes – O(1) (*)
+
+(*) when the graph is truly sparse, assuming that the operation is performed on a node whose adjacency list has a length in O(1).
+
+### Unit Testing
+
+Implement the unit tests for the library following the guidelines in the Unit Testing document.
+
+### Using the libraries that implement the Graph and Heap data structures
+
+Implement Dijkstra's algorithm to find the single-source shortest paths in a weighted directed graph, with all edge weights non-negative.
+
+The implementation of Dijkstra's algorithm must work on a graph built with the library implemented according to the specifications given above and must also use internally a min priority queue represented with a heap built with the library implemented according to the specifications of Exercise 3.
 
 
-### Uso della libreria che implementa la struttura dati Grafo e dell'algoritmo di Dijkstra
+### Using the library that implements the Graph data structure and Dijkstra's algorithm
 
-Si scriva un'applicazione che utilizza l'algoritmo di Dijkstra implementato per determinare i cammini minimi dalla città di Torino sul grafo descritto nel file italian\_dist\_graph.csv che potete trovare (compresso) all'indirizzo
+Write an application that uses the implemented Dijkstra's algorithm to find the shortest paths from the city of Turin on the graph described in the file italian\_dist\_graph.csv, which you can find (compressed) at
 
 ```
 https://datacloud.di.unito.it/index.php/s/PirTJpq4JMnpH3G
 ```
 
-Tale file contiene le distanze in metri tra alcune località
-italiane e una frazione delle località a loro più vicine.
-Il formato è un CSV standard: i campi sono separati da virgole; i record sono separati dal carattere di fine
-riga (\\n).
+This file contains the distances in metres between some Italian
+places and a fraction of the places closest to them.
+The format is a standard CSV: fields are separated by commas; records are separated by the end-of-line
+character (\\n).
 
-Ogni record contiene i seguenti dati:
+Each record contains the following data:
 
-- località 1: (tipo stringa) nome della località "sorgente". La stringa può contenere spazi, non può contenere virgole;
-- località 2: (tipo stringa) nome della località "destinazione". La stringa  può contenere spazi, non può contenere virgole;
-- distanza: (tipo float) distanza in metri tra le due località.
+- place 1: (string) name of the "source" place. The string can contain spaces, it cannot contain commas;
+- place 2: (string) name of the "destination" place. The string can contain spaces, it cannot contain commas;
+- distance: (float) distance in metres between the two places.
 
-**Note** :
+**Notes** :
 
-- potete interpretare le informazioni presenti nelle righe del file come   archi non diretti (pertanto, si suggerisce di inserire nel grafo sia l'arco di andata che quello di ritorno a fronte di ogni riga letta).
-- il file è stato creato a partire da un dataset poco accurato. I dati riportati contengono inesattezze e imprecisioni.
+- you can interpret the information in the lines of the file as undirected edges (therefore, we suggest inserting into the graph both the forward and the return edge for each line read).
+- the file was created from a not very accurate dataset. The data contain errors and inaccuracies.
 
-**Si ricorda** il file italian\_dist\_graph.csv **NON DEVE ESSERE OGGETTO DI COMMIT SU GIT!**
+**Remember** the file italian\_dist\_graph.csv **MUST NOT BE COMMITTED TO GIT!**
 
-**Controlli**
+**Checks**
 
-Un'implementazione corretta dell'algoritmo di Dijkstra, eseguita sui dati
-contenuti nel file italian\_dist\_graph.csv, dovrebbe determinare un cammino
-minimo tra "torino" e "catania" lungo ~1207.68 Km.
+A correct implementation of Dijkstra's algorithm, run on the data
+in the file italian\_dist\_graph.csv, should find a shortest
+path between "torino" and "catania" about 1207.68 Km long.
